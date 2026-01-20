@@ -166,7 +166,7 @@ Some ideas looking for contributors:
 If Skipera helps you, please consider supporting the project!
 
 <p align="center">
-  <a href="https://www.buymeacoffee.com/justHman">
+  <a href="https://drive.google.com/file/d/1gtKSu8iBc99grcnIH2CPifA929sTtI5U/view?usp=drive_link">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200">
   </a>
 </p>
