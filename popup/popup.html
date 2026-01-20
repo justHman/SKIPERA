@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skipera</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="../icons/icon48.png" alt="Skipera Logo">
+        <h1>Skipera</h1>
+      </div>
+      <span class="version">v1.0.0</span>
+    </header>
+
+    <main>
+      <!-- Status Section -->
+      <section class="status-section">
+        <div class="status-indicator" id="statusIndicator">
+          <span class="status-dot"></span>
+          <span class="status-text">Not connected</span>
+        </div>
+        <div class="course-info" id="courseInfo" style="display: none;">
+          <p class="course-name" id="courseName"></p>
+          <p class="course-id" id="courseId"></p>
+        </div>
+      </section>
+
+      <!-- Quick Actions -->
+      <section class="actions-section">
+        <h2>Quick Actions</h2>
+        <p class="actions-note">💡 Progress will be displayed on the Coursera page</p>
+        
+        <button class="action-btn primary" id="btnAutoComplete" disabled>
+          <span class="icon">🚀</span>
+          <span class="text">Auto Complete Course</span>
+        </button>
+        
+        <button class="action-btn" id="btnWatchVideos" disabled>
+          <span class="icon">📺</span>
+          <span class="text">Watch All Videos</span>
+        </button>
+        
+        <button class="action-btn" id="btnReadMaterials" disabled>
+          <span class="icon">📚</span>
+          <span class="text">Read Materials</span>
+        </button>
+        
+        <button class="action-btn ai coming-soon" id="btnSolveQuiz" disabled title="Feature in development">
+          <span class="icon">🤖</span>
+          <span class="text">Solve Quiz with AI</span>
+          <span class="badge">Coming Soon</span>
+        </button>
+      </section>
+
+      <!-- Progress Section -->
+      <section class="progress-section" id="progressSection" style="display: none;">
+        <h2>Progress</h2>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="progress-stats">
+          <span id="progressText">0/0 items</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="log-container">
+          <ul id="logList"></ul>
+        </div>
+      </section>
+
+      <!-- Settings Quick Access -->
+      <section class="settings-quick">
+        <label class="toggle-container disabled" title="Feature in development">
+          <input type="checkbox" id="toggleLLM" disabled>
+          <span class="toggle-slider"></span>
+          <span class="toggle-label">Use AI for quizzes <span class="badge-small">Soon</span></span>
+        </label>
+      </section>
+    </main>
+
+    <footer>
+      <button class="footer-btn" id="btnSettings">
+        <span>⚙️ Settings</span>
+      </button>
+      <button class="footer-btn" id="btnHelp">
+        <span>❓ Help</span>
+      </button>
+    </footer>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
