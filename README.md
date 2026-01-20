@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/justHman/SKIPERA/stargazers"><img src="https://img.shields.io/github/stars/justHman/SKIPERA?style=social" alt="Stars"></a>
   <a href="https://github.com/justHman/SKIPERA/fork"><img src="https://img.shields.io/github/forks/justHman/SKIPERA?style=social" alt="Forks"></a>
-  <a href="https://github.com/justHman/SKIPERA/issues"><img src="https://img.shields.io/github/issues/justHman/SKIPERA" alt="Issues"></a>
+  <a href="https://github.com/justHman/SKIPERA/issues"><img src="https://img.shields.io/github/issues/justHMan/SKIPERA" alt="Issues"></a>
   <a href="https://github.com/justHman/SKIPERA/blob/main/LICENSE"><img src="https://img.shields.io/github/license/justHman/SKIPERA" alt="License"></a>
 </p>
 
@@ -26,6 +26,14 @@
 ---
 
 ## ✨ Features
+
+<p align="center">
+  <img src="./images/demo1.png" alt="Demo 1" width="600">
+</p>
+
+<p align="center">
+  <img src="./images/demo2.png" alt="Demo 2" width="600">
+</p>
 
 | Feature | Status | Description |
 |---------|--------|-------------|
